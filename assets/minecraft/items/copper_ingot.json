@@ -7,7 +7,9 @@
       "model": "item/copper_ingot"
     },
     "entries": [
-        { "threshold": 1, "model": { "type": "model", "model": "tbcore:item/toybox/other/spotlight" } }
+        { "threshold": 1, "model": { "type": "model", "model": "tbcore:item/toybox/other/spotlight" } },
+        { "threshold": 2, "model": { "type": "model", "model": "tbcore:item/toybox/other/spotlight_1" } },
+        { "threshold": 3, "model": { "type": "model", "model": "tbcore:item/toybox/other/spotlight_2" } }
     ] 
   } 
 } 
